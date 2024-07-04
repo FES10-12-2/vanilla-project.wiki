@@ -1,1 +1,3 @@
-Welcome to the vanilla-project wiki!
+#바닐라 프로젝트
+
+## 12조 프로젝트 화이팅
